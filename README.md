@@ -3,8 +3,9 @@
 
 # Hi there, I'm Kritika Singh 👋
 
-### Software Developer | Backend Engineering | AI & ML Enthusiast
+### Software Developer | AI & ML Enthusiast
 
+Building intelligent applications and solving real-world problems through code.
 Building intelligent applications and solving real-world problems through code.
 
 <br/>
@@ -126,19 +127,25 @@ A data-focused project exploring customer churn and analytical workflows.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Kritika-17-may&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kritika-17-may&theme=tokyonight" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kritika-17-may&layout=compact&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kritika-17-may&theme=tokyonight" />
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kritika-17-may&theme=tokyonight" />
 
 <br/><br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=Kritika-17-may&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ---
 
