@@ -1,179 +1,122 @@
 
-<div align="center">
+<h1 align="center">Hi 👋, I'm Kritika Singh</h1>
 
-# Hi there, I'm Kritika Singh 👋
+<h3 align="center">Software Developer | Data Analyst</h3>
 
-### Software Developer | AI & ML Enthusiast
+<p align="center">
+  Building software solutions and transforming data into meaningful insights.
+</p>
 
-Building intelligent applications and solving real-world problems through code.
-Building intelligent applications and solving real-world problems through code.
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Kritika-17-may&label=Profile%20Views&color=6366f1&style=flat-square" />
-
-<br/><br/>
-
-<a href="https://github.com/Kritika-17-may">
-<img src="https://img.shields.io/badge/GitHub-Kritika--17--may-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="mailto:kritikasingh1705@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/kritika-singh-395aba309">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:kritikasingh1705@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+  <a href="https://github.com/Kritika-17-may">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech in Computer Science & Engineering at **BIT Mesra (2023–2027)**.
-- 💻 Passionate about Software Development, Backend Engineering and AI.
-- 🚀 Building AI-powered applications and backend systems.
-- 🧠 Solved **100+ Data Structures and Algorithms problems**.
-- 🔬 Research and internship experience in Software Development and AI/ML.
-- 🌱 Currently strengthening my skills in Backend Development, DSA and System Design.
-- 🎯 Open to Software Development Engineer and Backend Developer opportunities.
+- 🎓 B.Tech Computer Science student at **BIT Mesra (2023–2027)**
+- 💻 Interested in **Software Development and Data Analytics**
+- 🛠️ Building applications using Python, React, FastAPI and modern development tools
+- 📊 Interested in data analysis, SQL, Python, Excel and Power BI
+- 🧠 Solved **100+ DSA problems**
+- 🔬 Research and internship experience in software development, data management and AI/ML
+- 🌱 Continuously learning and improving my technical skills
+- 🎯 Open to opportunities in **Software Development and Data Analytics**
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js" />
-</p>
-
-### Frameworks & Development
+### 💻 Software Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,vite,fastapi,flask" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css,react,vite,fastapi,flask,docker,git,github,vscode" />
 </p>
 
-### Databases & Tools
+**Concepts:** Data Structures & Algorithms, OOP, DBMS, REST APIs
+
+### 📊 Data Analytics
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,docker,git,github,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,sqlite" />
 </p>
 
-### AI, ML & Data Analytics
-
-<p>
-<img src="https://img.shields.io/badge/FAISS-Vector%20Search-00599C?style=flat-square" />
-<img src="https://img.shields.io/badge/Sentence%20Transformers-NLP-orange?style=flat-square" />
-<img src="https://img.shields.io/badge/Gemini%20API-Google-4285F4?style=flat-square&logo=google" />
-<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas" />
-<img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=flat-square&logo=numpy" />
-<img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi" />
-</p>
+- **Languages:** Python, SQL
+- **Libraries:** Pandas, NumPy
+- **Visualization:** Power BI, Excel
+- **Databases:** MySQL, PostgreSQL, Oracle, SQLite
+- **Analytics:** Exploratory Data Analysis, Data Cleaning, Data Preprocessing, ETL
+- **BI:** DAX, Dashboard Development
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. DocuMind — AI-Powered Document Intelligence System
+### 💻 Software Development & AI
 
-An AI-powered document intelligence application built using Retrieval-Augmented Generation (RAG).
+| Project | Description | Tech Stack |
+|---|---|---|
+| [DocuMind](https://github.com/Kritika-17-may/DocuMind) | AI-powered document intelligence and question-answering system using RAG. | React, FastAPI, Python, FAISS, Gemini API |
+| [Log Analyzer](https://github.com/Kritika-17-may/log-analyzer) | Log analysis application for processing and exploring application logs. | FastAPI, SQLite, Tailwind CSS, Docker |
+| [Asset Tracking System](https://github.com/Kritika-17-may/asset-tracking-system) | Asset tracking and maintenance management system developed during internship. | Python, Flask, SQLAlchemy, SQLite |
 
-- Developed document ingestion and semantic search functionality.
-- Implemented vector search using FAISS.
-- Integrated Sentence Transformers for semantic embeddings.
-- Built REST APIs using FastAPI.
-- Integrated Gemini API for context-aware answers.
-- Developed frontend using React and Vite.
+### 📈 Data Analytics
 
-**Tech Stack:** Python, FastAPI, React, FAISS, Sentence Transformers, Gemini API, SQLite, Docker.
-
-[![GitHub](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Kritika-17-may/DocuMind)
-
-### 02. Log Analyzer
-
-An AI-powered log analysis web application.
-
-- Log parsing and severity filtering.
-- Keyword-based search.
-- Session persistence.
-- Backend API development.
-
-**Tech Stack:** Python, FastAPI, SQLite, Tailwind CSS, Docker.
-
-[![GitHub](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Kritika-17-may/log-analyzer)
-
-### 03. Customer Churn Pipeline
-
-A data-focused project exploring customer churn and analytical workflows.
-
-**Tech Stack:** Python, SQL, Data Analytics.
-
-[![GitHub](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Kritika-17-may/customer-churn-pipeline)
+| Project | Description | Tech Stack |
+|---|---|---|
+| [Customer Churn Pipeline](https://github.com/Kritika-17-may/customer-churn-pipeline) | Data pipeline and analysis project focused on customer churn. | Python, SQL, Data Analysis |
 
 ---
 
-## 💼 Experience & Research
+## 💼 Experience
 
-- **Rashtriya Ispat Nigam Limited (RINL)** — DBMS Intern  
-  Worked on an Asset Tracking and Maintenance Management System using Python, Flask and SQLite.
+- **Research Intern – IIT Patna**  
+  Worked on multimodal misinformation representation and research.
 
-- **IIT Patna** — Research Intern  
-  Worked on multimodal misinformation research and representation learning.
+- **DBMS Intern – Rashtriya Ispat Nigam Limited (RINL)**  
+  Worked on an Asset Tracking & Maintenance Management System using Python, Flask and SQLite.
 
-- **SVNIT** — Research Intern  
-  Worked on a skin cancer detection research project involving medical image analysis.
+- **Research Intern – SVNIT**  
+  Worked on a skin cancer detection research project involving dermoscopic images.
 
 ---
-
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kritika-17-may&theme=github_dark" width="95%" />
+</p>
 
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kritika-17-may&theme=tokyonight" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kritika-17-may&theme=github_dark" height="180em" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kritika-17-may&theme=github_dark" height="180em" />
+</p>
 
-<br/><br/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kritika-17-may&theme=tokyonight" />
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kritika-17-may&theme=tokyonight" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Kritika-17-may&theme=tokyonight&hide_border=true" />
-
-</div>
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Kritika-17-may&theme=dark&hide_border=true" />
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-<div align="center">
+I'm always interested in connecting with developers, data enthusiasts and people working on exciting projects.
 
-<a href="https://github.com/Kritika-17-may">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
-</a>
+📧 **Email:** kritikasingh1705@gmail.com
 
-<a href="https://linkedin.com/in/kritika-singh-395aba309">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
+💼 **LinkedIn:** [Kritika Singh](https://linkedin.com/in/kritika-singh-395aba309)
 
-<a href="mailto:kritikasingh1705@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+🐙 **GitHub:** [Kritika-17-may](https://github.com/Kritika-17-may)
 
-</div>
-
----
-
-<div align="center">
-
-### ✨ Keep Learning. Keep Building. Keep Growing.
-
-*Thanks for visiting my GitHub profile!*
-
-</div>
-
+<p align="center">
+  <b>Thanks for visiting my profile! 😊</b>
+</p>
