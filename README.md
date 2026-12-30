@@ -27,7 +27,7 @@
 - 💻 Interested in **Software Development and Data Analytics**
 - 🛠️ Building applications using Python, React, FastAPI and modern development tools
 - 📊 Interested in data analysis, SQL, Python, Excel and Power BI
-- - 🧠 Practicing Data Structures & Algorithms and strengthening problem-solving skills
+- 🧠 Practicing Data Structures & Algorithms and strengthening problem-solving skills
 - 🔬 Research and internship experience in software development, data management and AI/ML
 - 🌱 Continuously learning and improving my technical skills
 - 🎯 Open to opportunities in **Software Development and Data Analytics**
@@ -93,16 +93,37 @@
 
 ---
 
+
+---
+
 ## 💼 Experience
 
-- **Research Intern – IIT Patna**  
-  Worked on multimodal misinformation representation and research.
+### 🔬 Research Intern | IIT Patna
+*2026*
 
-- **DBMS Intern – Rashtriya Ispat Nigam Limited (RINL)**  
-  Worked on an Asset Tracking & Maintenance Management System using Python, Flask and SQLite.
+- Worked on multimodal misinformation representation as part of a research project.
+- Worked with a dataset containing 28,532 records.
+- Explored data processing and research methodologies for misinformation analysis.
 
-- **Research Intern – SVNIT**  
-  Worked on a skin cancer detection research project involving dermoscopic images.
+### 💻 DBMS Intern | Rashtriya Ispat Nigam Limited (RINL)
+*June 2026 – July 2026*
+
+- Developed an Asset Tracking & Maintenance Management System.
+- Worked with Python, Flask, SQLAlchemy and SQLite.
+- Improved data retrieval and query performance by 25%.
+
+### 🧬 Research Intern | SVNIT
+*December 2025 – January 2026*
+
+- Worked on a skin cancer detection research project using dermoscopic images.
+- Worked with a dataset of 5,000+ images.
+- Contributed to a computer vision model achieving 92% accuracy.
+
+---
+
+
+---
+
 
 ---
 
@@ -113,13 +134,16 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kritika-17-may&theme=github_dark" height="180em" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kritika-17-may&theme=github_dark" height="180em" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kritika-17-may&theme=github_dark" width="45%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kritika-17-may&theme=github_dark" width="45%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Kritika-17-may&theme=dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Kritika-17-may&theme=dark&hide_border=true" width="70%" />
 </p>
+
+---
+
 
 ---
 
