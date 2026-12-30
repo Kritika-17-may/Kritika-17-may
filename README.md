@@ -27,7 +27,7 @@
 - 💻 Interested in **Software Development and Data Analytics**
 - 🛠️ Building applications using Python, React, FastAPI and modern development tools
 - 📊 Interested in data analysis, SQL, Python, Excel and Power BI
-- 🧠 Solved **100+ DSA problems**
+- - 🧠 Practicing Data Structures & Algorithms and strengthening problem-solving skills
 - 🔬 Research and internship experience in software development, data management and AI/ML
 - 🌱 Continuously learning and improving my technical skills
 - 🎯 Open to opportunities in **Software Development and Data Analytics**
