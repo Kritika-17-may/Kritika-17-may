@@ -134,8 +134,9 @@
 
 ## 🏆 Achievements & Highlights
 
+
+- 🚀 **Global Finalist** at Empresario 2026, IIT Kharagpur.
 - 🥇 Selected at the inter-college level for **Smart India Hackathon 2025**.
-- 🚀 **Top 20** at Empresario 2026, IIT Kharagpur.
 - 📈 Achieved **99.63 percentile** in Naukri Campus Young Turks.
 - 🛰️ Participated in an **ISRO program**.
 
